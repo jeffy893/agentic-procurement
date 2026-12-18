@@ -1,8 +1,9 @@
+from .paths import AUDIT_DIR, REPORT_DIR
 import json
 from datetime import datetime
 
 class HTMLReportGenerator:
-    def __init__(self, report_file='master_audit_report.json'):
+    def __init__(self, report_file=str(AUDIT_DIR / 'master_audit_report.json')):
         with open(report_file, 'r') as f:
             self.report = json.load(f)
     
@@ -185,8 +186,8 @@ if __name__ == "__main__":
     generator = HTMLReportGenerator()
     html_content = generator.generate_html_report()
     
-    with open('audit_report.html', 'w') as f:
+    with open(str(REPORT_DIR / 'audit_report.html'), 'w') as f:
         f.write(html_content)
     
-    print("HTML audit report saved as 'audit_report.html'")
+    print(f"HTML audit report saved as {REPORT_DIR / 'audit_report.html'}")
     print("Open the file in your web browser to view the interactive report.")

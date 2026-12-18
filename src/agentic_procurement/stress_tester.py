@@ -1,3 +1,4 @@
+from .paths import RAW_MATERIALS, AUDIT_DIR
 import json
 import random
 import copy
@@ -205,7 +206,7 @@ class StressTester:
         return report
 
 if __name__ == "__main__":
-    with open('raw_materials.json', 'r') as f:
+    with open(str(RAW_MATERIALS), 'r') as f:
         materials = json.load(f)
     
     tester = StressTester()
@@ -234,7 +235,7 @@ if __name__ == "__main__":
     print(f"  Status: {mem_test['status']}")
     
     # Save detailed report
-    with open('stress_test_report.json', 'w') as f:
+    with open(str(AUDIT_DIR / 'stress_test_report.json'), 'w') as f:
         json.dump(report, f, indent=2)
     
     print(f"\nDetailed report saved to stress_test_report.json")

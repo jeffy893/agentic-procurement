@@ -1,4 +1,6 @@
+from .paths import RAW_MATERIALS, AUDIT_DIR, OUTPUT_DIR
 import json
+import os
 import re
 from datetime import datetime, timedelta
 
@@ -113,20 +115,20 @@ class ComplianceValidator:
         import os
         
         # Check if email records are maintained
-        if not os.path.exists('supplier_switch_email.txt'):
+        if not os.path.exists(str(OUTPUT_DIR / 'supplier_switch_email.txt')):
             self.violations.append({
                 'type': 'missing_audit_trail',
                 'description': 'Email records not found'
             })
         
         # Check if data files have timestamps
-        if os.path.exists('raw_materials.json'):
-            stat = os.stat('raw_materials.json')
+        if os.path.exists(str(RAW_MATERIALS)):
+            stat = os.stat(str(RAW_MATERIALS))
             file_age = datetime.now() - datetime.fromtimestamp(stat.st_mtime)
             if file_age > timedelta(days=30):
                 self.warnings.append({
                     'type': 'stale_data',
-                    'file': 'raw_materials.json',
+                    'file': str(RAW_MATERIALS),
                     'age_days': file_age.days
                 })
     
@@ -164,7 +166,7 @@ class ComplianceValidator:
         return report
 
 if __name__ == "__main__":
-    with open('raw_materials.json', 'r') as f:
+    with open(str(RAW_MATERIALS), 'r') as f:
         materials = json.load(f)
     
     validator = ComplianceValidator()
@@ -191,7 +193,7 @@ if __name__ == "__main__":
             print(f"  - {violation['type']}: {violation}")
     
     # Save detailed report
-    with open('compliance_audit_report.json', 'w') as f:
+    with open(str(AUDIT_DIR / 'compliance_audit_report.json'), 'w') as f:
         json.dump(report, f, indent=2)
     
     print(f"\nDetailed report saved to compliance_audit_report.json")

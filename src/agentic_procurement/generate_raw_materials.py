@@ -1,3 +1,4 @@
+from .paths import RAW_MATERIALS
 import json
 import random
 from faker import Faker
@@ -46,7 +47,7 @@ for spec in common_specs:
 random.shuffle(materials)
 
 # Write to JSON file
-with open('raw_materials.json', 'w') as f:
+with open(str(RAW_MATERIALS), 'w') as f:
     json.dump(materials, f, indent=2)
 
 print(f"Generated {len(materials)} materials in raw_materials.json")

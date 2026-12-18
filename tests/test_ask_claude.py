@@ -1,4 +1,4 @@
-from ask_claude import ask_claude
+from agentic_procurement.ask_claude import ask_claude
 
 # Example usage (requires AWS credentials and Bedrock access)
 if __name__ == "__main__":

@@ -1,7 +1,8 @@
+from .paths import RAW_MATERIALS, AUDIT_DIR
 import json
 import random
 from datetime import datetime
-from evaluate_purchase import evaluate_purchase
+from .evaluate_purchase import evaluate_purchase
 
 class ResilienceAuditor:
     def __init__(self):
@@ -124,7 +125,7 @@ class ResilienceAuditor:
         return report
 
 if __name__ == "__main__":
-    with open('raw_materials.json', 'r') as f:
+    with open(str(RAW_MATERIALS), 'r') as f:
         materials = json.load(f)
     
     auditor = ResilienceAuditor()
@@ -154,7 +155,7 @@ if __name__ == "__main__":
     print(f"Compliance Violations: {len(report['compliance_violations'])}")
     
     # Save detailed report
-    with open('resilience_audit_report.json', 'w') as f:
+    with open(str(AUDIT_DIR / 'resilience_audit_report.json'), 'w') as f:
         json.dump(report, f, indent=2)
     
     print("\nDetailed report saved to resilience_audit_report.json")

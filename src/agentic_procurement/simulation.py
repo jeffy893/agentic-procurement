@@ -1,8 +1,9 @@
+from .paths import RAW_MATERIALS, OUTPUT_DIR
 import json
-from ask_claude import ask_claude
+from .ask_claude import ask_claude
 
 # Load JSON data
-with open('raw_materials.json', 'r') as f:
+with open(str(RAW_MATERIALS), 'r') as f:
     materials = json.load(f)
 
 # Create scenario: Set one of the interchangeable items to low stock
@@ -57,6 +58,6 @@ print("=" * 50)
 print(email)
 
 # Store the email
-with open('supplier_switch_email.txt', 'w') as f:
+with open(str(OUTPUT_DIR / 'supplier_switch_email.txt'), 'w') as f:
     f.write(email)
 print("\nEmail saved to supplier_switch_email.txt")

@@ -1,3 +1,4 @@
+from .paths import AUDIT_DIR, REPORT_DIR
 import json
 import matplotlib.pyplot as plt
 import seaborn as sns
@@ -6,7 +7,7 @@ from datetime import datetime
 import matplotlib.patches as patches
 
 class VisualReportGenerator:
-    def __init__(self, report_file='master_audit_report.json'):
+    def __init__(self, report_file=str(AUDIT_DIR / 'master_audit_report.json')):
         with open(report_file, 'r') as f:
             self.report = json.load(f)
         
@@ -55,7 +56,7 @@ class VisualReportGenerator:
         self.create_metrics_table(ax8)
         
         plt.tight_layout()
-        plt.savefig('audit_dashboard.png', dpi=300, bbox_inches='tight')
+        plt.savefig(str(REPORT_DIR / 'audit_dashboard.png'), dpi=300, bbox_inches='tight')
         plt.show()
         
     def create_health_gauge(self, ax):
@@ -255,4 +256,4 @@ class VisualReportGenerator:
 if __name__ == "__main__":
     generator = VisualReportGenerator()
     generator.create_dashboard()
-    print("Visual audit dashboard saved as 'audit_dashboard.png'")
+    print(f"Visual audit dashboard saved as {REPORT_DIR / 'audit_dashboard.png'}")

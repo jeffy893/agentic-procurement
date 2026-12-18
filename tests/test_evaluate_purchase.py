@@ -1,8 +1,9 @@
+from pathlib import Path
 import json
-from evaluate_purchase import evaluate_purchase
+from agentic_procurement.evaluate_purchase import evaluate_purchase
 
 # Load the raw materials data
-with open('raw_materials.json', 'r') as f:
+with open(Path(__file__).resolve().parents[1] / 'data' / 'raw_materials.json', 'r') as f:
     materials = json.load(f)
 
 # Test cases

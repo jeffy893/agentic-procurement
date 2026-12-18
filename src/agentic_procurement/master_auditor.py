@@ -1,8 +1,9 @@
+from .paths import RAW_MATERIALS, AUDIT_DIR
 import json
 from datetime import datetime
-from resilience_auditor import ResilienceAuditor
-from compliance_validator import ComplianceValidator
-from stress_tester import StressTester
+from .resilience_auditor import ResilienceAuditor
+from .compliance_validator import ComplianceValidator
+from .stress_tester import StressTester
 
 class MasterAuditor:
     def __init__(self):
@@ -147,7 +148,7 @@ class MasterAuditor:
         print(f"\nNext audit recommended: {summary['next_audit_recommended']}")
 
 if __name__ == "__main__":
-    with open('raw_materials.json', 'r') as f:
+    with open(str(RAW_MATERIALS), 'r') as f:
         materials = json.load(f)
     
     master_auditor = MasterAuditor()
@@ -157,7 +158,7 @@ if __name__ == "__main__":
     master_auditor.print_executive_summary(master_report)
     
     # Save comprehensive report
-    with open('master_audit_report.json', 'w') as f:
+    with open(str(AUDIT_DIR / 'master_audit_report.json'), 'w') as f:
         json.dump(master_report, f, indent=2)
     
     print(f"\nComprehensive audit report saved to master_audit_report.json")

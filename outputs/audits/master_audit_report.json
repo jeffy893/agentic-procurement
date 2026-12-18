@@ -1,0 +1,495 @@
+{
+  "audit_timestamp": "2026-12-18T05:47:40.520337",
+  "overall_health_score": 22.2,
+  "risk_level": "HIGH",
+  "recommendation": "Immediate attention required - multiple critical issues detected",
+  "component_scores": {
+    "resilience": 50.0,
+    "compliance": 0,
+    "stress_resistance": 16.666666666666664
+  },
+  "detailed_reports": {
+    "resilience": {
+      "timestamp": "2026-12-18T05:47:40.516924",
+      "spec_matching": {
+        "accuracy": 1.0,
+        "total_tests": 1225,
+        "correct": 1225
+      },
+      "price_compliance": [],
+      "stock_analysis": {
+        "total_items": 50,
+        "low_stock_count": 10,
+        "critical_stock_count": 3,
+        "low_stock_percentage": 20.0,
+        "critical_items": [
+          "SKU-6898-DmY",
+          "SKU-4999-BSw",
+          "SKU-7201-pYe"
+        ]
+      },
+      "substitute_analysis": {
+        "substitutes_found": 0,
+        "items_without_substitutes": [
+          "SKU-6898-DmY",
+          "SKU-7270-Awz",
+          "SKU-4999-BSw",
+          "SKU-2808-QXa",
+          "SKU-5057-Dcp",
+          "SKU-7201-pYe",
+          "SKU-7153-JNW",
+          "SKU-4278-lzs",
+          "SKU-9541-ofU",
+          "SKU-7680-mgG"
+        ],
+        "substitute_coverage": 0.0
+      },
+      "compliance_violations": [],
+      "resilience_score": 50.0
+    },
+    "compliance": {
+      "timestamp": "2026-12-18T05:47:40.519391",
+      "compliance_score": 0,
+      "total_violations": 50,
+      "total_warnings": 1,
+      "violations": [
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-8899-Pkd",
+          "item2": "SKU-6898-DmY",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-8899-Pkd",
+          "item2": "SKU-7270-Awz",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-8899-Pkd",
+          "item2": "SKU-4999-BSw",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-8899-Pkd",
+          "item2": "SKU-1607-Trq",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-8899-Pkd",
+          "item2": "SKU-2808-QXa",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-6898-DmY",
+          "item2": "SKU-7270-Awz",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-6898-DmY",
+          "item2": "SKU-4999-BSw",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-6898-DmY",
+          "item2": "SKU-1607-Trq",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-6898-DmY",
+          "item2": "SKU-2808-QXa",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-6898-DmY",
+          "item2": "SKU-1490-gFH",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-7270-Awz",
+          "item2": "SKU-4999-BSw",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-7270-Awz",
+          "item2": "SKU-1607-Trq",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-7270-Awz",
+          "item2": "SKU-2808-QXa",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-7270-Awz",
+          "item2": "SKU-1490-gFH",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-7270-Awz",
+          "item2": "SKU-1499-TRE",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-4999-BSw",
+          "item2": "SKU-1607-Trq",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-4999-BSw",
+          "item2": "SKU-2808-QXa",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-4999-BSw",
+          "item2": "SKU-1490-gFH",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-4999-BSw",
+          "item2": "SKU-1499-TRE",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-4999-BSw",
+          "item2": "SKU-3878-Gco",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-1607-Trq",
+          "item2": "SKU-2808-QXa",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-1607-Trq",
+          "item2": "SKU-1490-gFH",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-1607-Trq",
+          "item2": "SKU-1499-TRE",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-1607-Trq",
+          "item2": "SKU-3878-Gco",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-1607-Trq",
+          "item2": "SKU-3750-PFm",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-2808-QXa",
+          "item2": "SKU-1490-gFH",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-2808-QXa",
+          "item2": "SKU-1499-TRE",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-2808-QXa",
+          "item2": "SKU-3878-Gco",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-2808-QXa",
+          "item2": "SKU-3750-PFm",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-2808-QXa",
+          "item2": "SKU-0313-WGy",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-1490-gFH",
+          "item2": "SKU-1499-TRE",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-1490-gFH",
+          "item2": "SKU-3878-Gco",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-1490-gFH",
+          "item2": "SKU-3750-PFm",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-1490-gFH",
+          "item2": "SKU-0313-WGy",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-1490-gFH",
+          "item2": "SKU-4305-avF",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-1499-TRE",
+          "item2": "SKU-3878-Gco",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-1499-TRE",
+          "item2": "SKU-3750-PFm",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-1499-TRE",
+          "item2": "SKU-0313-WGy",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-1499-TRE",
+          "item2": "SKU-4305-avF",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-1499-TRE",
+          "item2": "SKU-7789-edG",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-3878-Gco",
+          "item2": "SKU-3750-PFm",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-3878-Gco",
+          "item2": "SKU-0313-WGy",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-3878-Gco",
+          "item2": "SKU-4305-avF",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-3878-Gco",
+          "item2": "SKU-7789-edG",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-3878-Gco",
+          "item2": "SKU-5488-eGD",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-3750-PFm",
+          "item2": "SKU-0313-WGy",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-3750-PFm",
+          "item2": "SKU-4305-avF",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-3750-PFm",
+          "item2": "SKU-7789-edG",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-3750-PFm",
+          "item2": "SKU-5488-eGD",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "type": "decision_function_error",
+          "item1": "SKU-3750-PFm",
+          "item2": "SKU-5895-agS",
+          "error": "No module named 'evaluate_purchase'"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "stale_data",
+          "file": "/Users/jefferson/000_coderepo/04_integralmass-repo/agentic-procurement/data/raw_materials.json",
+          "age_days": 353
+        }
+      ],
+      "summary": {
+        "data_integrity": 0,
+        "business_rules": 0,
+        "decision_logic": 50,
+        "audit_trail": 0
+      }
+    },
+    "stress_test": {
+      "timestamp": "2026-12-18T05:47:40.519404",
+      "data_corruption_tests": [
+        {
+          "test": "missing_price",
+          "status": "passed",
+          "error_handled": "No module named 'evaluate_purchase'"
+        },
+        {
+          "test": "invalid_price_type",
+          "status": "passed",
+          "error_handled": "local variable 'evaluate_purchase' referenced before assignment"
+        }
+      ],
+      "extreme_value_tests": [
+        {
+          "test": "extreme_high_price",
+          "status": "failed",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "test": "negative_inventory",
+          "status": "warning",
+          "value": -1,
+          "note": "Negative inventory detected"
+        }
+      ],
+      "concurrent_decision_tests": [
+        {
+          "test": "concurrent_decision_0",
+          "status": "failed",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "test": "concurrent_decision_1",
+          "status": "failed",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "test": "concurrent_decision_2",
+          "status": "failed",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "test": "concurrent_decision_3",
+          "status": "failed",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "test": "concurrent_decision_4",
+          "status": "failed",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "test": "decision_consistency",
+          "status": "failed",
+          "decisions": []
+        }
+      ],
+      "memory_usage_test": {
+        "test": "memory_usage",
+        "dataset_size": 5000,
+        "initial_memory": 40056,
+        "final_memory": 40056,
+        "low_stock_processed": 1000,
+        "status": "passed"
+      },
+      "edge_case_tests": [
+        {
+          "test": "empty_tech_specs",
+          "status": "failed",
+          "error": "No module named 'evaluate_purchase'"
+        },
+        {
+          "test": "identical_items",
+          "status": "failed",
+          "error": "local variable 'evaluate_purchase' referenced before assignment"
+        }
+      ],
+      "failure_scenarios": [
+        {
+          "scenario": "supply_chain_crisis",
+          "low_stock_items": 50,
+          "total_items": 50,
+          "crisis_level": "critical"
+        },
+        {
+          "scenario": "no_substitutes_available",
+          "items_without_substitutes": 10,
+          "risk_level": "high"
+        }
+      ],
+      "resilience_percentage": 16.666666666666664
+    }
+  },
+  "critical_findings": [
+    {
+      "category": "resilience",
+      "severity": "high",
+      "issue": "Low resilience score: 50.0/100",
+      "impact": "Agent may make incorrect procurement decisions"
+    },
+    {
+      "category": "compliance",
+      "severity": "high",
+      "issue": "50 critical compliance violations",
+      "impact": "Regulatory non-compliance and audit failures"
+    },
+    {
+      "category": "stress_resistance",
+      "severity": "medium",
+      "issue": "3 stress test failures",
+      "impact": "Agent may fail under adverse conditions"
+    }
+  ],
+  "audit_summary": {
+    "total_items_audited": 1225,
+    "low_stock_items": 10,
+    "substitute_coverage": "0.0%",
+    "compliance_violations": 50,
+    "stress_test_pass_rate": "16.7%",
+    "audit_duration": "< 1 minute",
+    "next_audit_recommended": "30 days"
+  }
+}
